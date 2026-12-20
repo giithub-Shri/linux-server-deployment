@@ -1,1 +1,4 @@
 Deployment environment: production
+Application server: Gunicorn
+Reverse proxy: Nginx
+Monitoring: Enabled
