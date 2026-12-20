@@ -17,3 +17,10 @@ def health():
     return jsonify({
         "status": "healthy"
     }), 200
+@main.route("/info")
+def info():
+    return jsonify({
+        "application": "Linux Server Deployment",
+        "version": "1.0.0",
+        "environment": "production"
+    })
